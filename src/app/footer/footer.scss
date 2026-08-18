@@ -1,0 +1,389 @@
+.site-footer {
+    width: 100%;
+    background-color: #f5f5f5;
+    border-top: 1px solid #e5e7eb;
+}
+
+.footer__container {
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+
+    padding: 3rem 1rem 0;
+}
+
+.footer__content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+
+    gap: 2.5rem;
+}
+
+
+// =====================================================
+// COLUMNAS
+// =====================================================
+
+.footer__column {
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+
+    gap: 1rem;
+}
+
+
+// =====================================================
+// EMPRESA
+// =====================================================
+
+.footer__brand {
+    display: flex;
+    align-items: center;
+
+    img {
+        width: 128px;
+        max-width: 100%;
+        height: auto;
+    }
+}
+
+
+// =====================================================
+// TÍTULOS
+// =====================================================
+
+.footer__title {
+    margin: 0;
+
+    color: #1f2937;
+
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+
+// =====================================================
+// SECCIONES
+// =====================================================
+
+.footer__section {
+    display: flex;
+    flex-direction: column;
+
+    gap: 0.75rem;
+
+    min-width: 0;
+}
+
+
+// =====================================================
+// REDES
+// =====================================================
+
+.footer__socials {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+
+    gap: 0.75rem;
+}
+
+.footer__social {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 40px;
+    min-width: 40px;
+    height: 40px;
+
+    border-radius: 50%;
+
+    color: #4b5563;
+    background-color: #e5e7eb;
+
+    text-decoration: none;
+
+    transition:
+        color 0.2s ease,
+        background-color 0.2s ease,
+        transform 0.2s ease;
+
+    &:hover {
+        transform: translateY(-2px);
+    }
+
+    &:focus-visible {
+        outline: 2px solid #111827;
+        outline-offset: 2px;
+    }
+}
+
+.footer__social--facebook:hover {
+    color: #ffffff;
+    background-color: #1877f2;
+}
+
+.footer__social--whatsapp:hover {
+    color: #ffffff;
+    background-color: #25d366;
+}
+
+
+// =====================================================
+// CORREO
+// =====================================================
+
+.footer__email {
+    display: flex;
+    align-items: flex-start;
+
+    min-width: 0;
+
+    gap: 0.6rem;
+
+    color: #4b5563;
+
+    font-size: 0.875rem;
+    font-weight: 500;
+
+    text-decoration: none;
+
+    overflow-wrap: anywhere;
+    word-break: break-word;
+
+    transition: color 0.2s ease;
+
+    i {
+        flex-shrink: 0;
+        margin-top: 0.15rem;
+    }
+
+    &:hover {
+        color: #2563eb;
+    }
+
+    &:focus-visible {
+        outline: 2px solid #111827;
+        outline-offset: 2px;
+    }
+}
+
+
+// =====================================================
+// ENLACES
+// =====================================================
+
+.footer__links {
+    display: flex;
+    flex-direction: column;
+
+    gap: 0.65rem;
+
+    min-width: 0;
+
+    list-style: none;
+}
+
+.footer__links li {
+    min-width: 0;
+}
+
+.footer__links a {
+    display: inline-block;
+
+    max-width: 100%;
+
+    color: #4b5563;
+
+    font-size: 0.875rem;
+    line-height: 1.5;
+
+    text-decoration: none;
+
+    overflow-wrap: anywhere;
+
+    transition:
+        color 0.2s ease,
+        padding-left 0.2s ease;
+
+    &:hover {
+        padding-left: 0.25rem;
+        color: #2563eb;
+    }
+
+    &:focus-visible {
+        outline: 2px solid #111827;
+        outline-offset: 2px;
+    }
+}
+
+
+// =====================================================
+// CONTACTO
+// =====================================================
+
+.footer__contact {
+    display: flex;
+    flex-direction: column;
+
+    gap: 0.75rem;
+
+    min-width: 0;
+}
+
+.footer__contact-link {
+    display: inline-flex;
+    align-items: center;
+
+    min-width: 0;
+
+    gap: 0.6rem;
+
+    color: #4b5563;
+
+    font-size: 0.875rem;
+    font-weight: 500;
+
+    text-decoration: none;
+
+    transition: color 0.2s ease;
+
+    span {
+        overflow-wrap: anywhere;
+    }
+
+    i {
+        flex-shrink: 0;
+    }
+
+    &:hover {
+        color: #25d366;
+    }
+
+    &:focus-visible {
+        outline: 2px solid #111827;
+        outline-offset: 2px;
+    }
+}
+
+
+// =====================================================
+// HORARIO
+// =====================================================
+
+.footer__schedule {
+    display: flex;
+    flex-direction: column;
+
+    gap: 0.35rem;
+
+    margin-top: 0.75rem;
+
+    p {
+        margin: 0;
+
+        color: #4b5563;
+
+        font-size: 0.875rem;
+        line-height: 1.5;
+
+        overflow-wrap: anywhere;
+    }
+}
+
+
+// =====================================================
+// COPYRIGHT
+// =====================================================
+
+.footer__bottom {
+    margin-top: 2.5rem;
+    padding: 1.5rem 0;
+
+    border-top: 1px solid #d1d5db;
+
+    text-align: center;
+
+    p {
+        margin: 0;
+
+        color: #6b7280;
+
+        font-size: 0.75rem;
+        line-height: 1.5;
+
+        overflow-wrap: anywhere;
+    }
+}
+
+
+// =====================================================
+// TABLET
+// =====================================================
+
+@media (min-width: 768px) {
+
+    .footer__container {
+        padding: 3.5rem 1.5rem 0;
+    }
+
+    .footer__content {
+        grid-template-columns:
+            minmax(0, 1fr) minmax(0, 1fr);
+
+        gap: 3rem 2rem;
+    }
+
+}
+
+
+// =====================================================
+// LAPTOP
+// =====================================================
+
+@media (min-width: 1024px) {
+
+    .footer__container {
+        padding: 4rem 2rem 0;
+    }
+
+    .footer__content {
+        grid-template-columns:
+            minmax(0, 1.4fr) minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr);
+
+        gap: 3rem;
+    }
+
+}
+
+
+// =====================================================
+// PC / MONITOR
+// =====================================================
+
+@media (min-width: 1440px) {
+
+    .footer__container {
+        padding: 4.5rem 2.5rem 0;
+    }
+
+    .footer__content {
+        gap: 4rem;
+    }
+
+    .footer__links a,
+    .footer__email,
+    .footer__contact-link,
+    .footer__schedule p {
+        font-size: 0.9rem;
+    }
+
+    .footer__bottom {
+        margin-top: 3.5rem;
+    }
+
+}
